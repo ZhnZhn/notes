@@ -37,7 +37,7 @@
     "@babel/preset-env": "^7.29.17",
     "@babel/preset-flow": "^7.29.17",
     "@babel/preset-react": "^7.29.17",
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
     "@rspack/cli": "^2.3.4",
     "@rspack/core": "^2.3.4",
@@ -54,12 +54,9 @@
     "flow-parser": "^0.334.0",
     "html-rspack-plugin": "^6.1.12",
     "react-refresh": "^0.18.0",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "terser-webpack-plugin": "^5.6.1",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.1"
-  },
-  "overrides": {
-    "glob": "~14.0.3"
   }
 }
